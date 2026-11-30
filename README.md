@@ -59,8 +59,8 @@ The dataset includes information such as:
 
 The Power BI dashboard provides an interactive view of electric vehicle sales and performance using charts, KPI cards, filters, and tables.
 
-## Project File
+## Dashboard Preview
 
-The `.pbix` Power BI project file is included in this repository.
+![EV Sales Dashboard](EV-Sales-Dashboard.png)
 
 
